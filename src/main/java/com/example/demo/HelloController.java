@@ -21,6 +21,6 @@ public class HelloController {
     public String getUser() {
         log.info("User API accessed");
 
-        return "User: Om, Role: Software Developer";
+        return "User: Om.P.C, Role: Software Developer";
     }
 }
